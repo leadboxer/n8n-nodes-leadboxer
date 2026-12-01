@@ -8,7 +8,7 @@ import {
 export class LeadBoxerApi implements ICredentialType {
 	name = 'leadBoxerApi';
 	displayName = 'LeadBoxer API';
-	documentationUrl = 'https://developers.leadboxer.com/inactive';
+	documentationUrl = 'https://developers.leadboxer.com/docs/n8n';
 	icon = 'file:../nodes/leadboxer/leadboxer.svg' as const;
 	properties: INodeProperties[] = [
 		{
@@ -34,12 +34,9 @@ export class LeadBoxerApi implements ICredentialType {
 
 	test: ICredentialTestRequest = {
 		request: {
-			baseURL: 'https://data.leadboxer.com/api',
-			url: '/ip-lookup',
+			baseURL: 'https://api.leadboxer.com/v1',
+			url: '/management/credits',
 			method: 'GET',
-			qs: {
-				ip: '8.8.8.8',
-			},
 		},
 	};
 }
