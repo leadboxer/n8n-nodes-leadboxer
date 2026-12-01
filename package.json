@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-leadboxer",
-	"version": "0.1.0",
-	"description": "n8n node for LeadBoxer API - Domain and IP lookup for lead generation",
+	"version": "0.2.0",
+	"description": "n8n node for the LeadBoxer API: IP, domain and email lookup, and finding people by persona",
 	"license": "MIT",
 	"homepage": "https://www.leadboxer.com/",
 	"keywords": [
@@ -11,6 +11,9 @@
 		"lead-generation",
 		"ip-lookup",
 		"domain-lookup",
+		"email-lookup",
+		"persona-lookup",
+		"contact-enrichment",
 		"geolocation"
 	],
 	"author": {
@@ -56,6 +59,7 @@
 		"n8n-workflow": "*"
 	},
 	"publishConfig": {
-    "access": "public"
-  }
+		"access": "public",
+		"provenance": true
+	}
 }
